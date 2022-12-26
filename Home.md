@@ -18,3 +18,5 @@ The decomposition of the list of functions is presented in a mind map:
 5. E2E testing
 
 ## Test Case Examples:[Test Case Examples](https://github.com/Diko0/Final-Project-Exam-of-Masa-QA-Course/wiki/Test-Case-Examples)
+
+Defects Examples:[Defects Examples](https://github.com/Diko0/Final-Project-Exam-of-Masa-QA-Course/wiki/BUGs-in-JIRA)
