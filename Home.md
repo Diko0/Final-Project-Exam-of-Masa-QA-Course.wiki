@@ -16,4 +16,3 @@ The decomposition of the list of functions is presented in a mind map:
 3. GUI testing
 4. Integration testing
 5. E2E testing
-
