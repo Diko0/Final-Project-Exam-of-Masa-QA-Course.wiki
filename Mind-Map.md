@@ -1,1 +1,0 @@
-[Mind Map Bank Saint-Petersburg](https://drive.google.com/file/d/1XUulY6j9BF7fE6j3kCi4RXg_c_4AlB5H/view?usp=sharing)
